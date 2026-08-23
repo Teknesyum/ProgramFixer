@@ -7,7 +7,7 @@ PublisherUrl: https://github.com/Teknesyum
 PublisherSupportUrl: https://github.com/Teknesyum/Ghostlist/issues
 PackageName: Ghostlist
 PackageUrl: https://github.com/Teknesyum/Ghostlist
-License: MIT
+License: AGPL-3.0-or-later
 LicenseUrl: https://github.com/Teknesyum/Ghostlist/blob/main/LICENSE
 Copyright: Copyright (c) 2026 Teknesyum
 ShortDescription: Find and fix the records Windows leaves behind after an uninstall.
