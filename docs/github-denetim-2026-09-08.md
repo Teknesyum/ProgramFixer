@@ -7,3 +7,7 @@ Merkezi GitHub denetimi tarafından yapılan değişiklikler:
 - README "Support" + "License" bölümleri tek "License" + imza düzenine indirildi; shields.io yerine `assets/badge-*.svg` (Runly standardı).
 - Depo wiki kapatıldı.
 - `packaging/winget/` mevcut, README'deki winget cümlesi doğru bırakıldı.
+
+## Kalan (kullanıcı onayı gerekir)
+
+- [Unreleased] birikmiş; v2.0.3 kesilsin mi.
