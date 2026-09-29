@@ -1,0 +1,74 @@
+{
+  "icon": ".teknesyum/icon.png",
+  "screenshot": ".teknesyum/shot.jpg",
+  "full": ".teknesyum/full.jpg",
+  "catalog": {
+    "category": "system",
+    "tags": {
+      "tr": [
+        "windows",
+        "kaldırma-artığı",
+        "temizlik",
+        "yedek"
+      ],
+      "en": [
+        "windows",
+        "uninstall-leftovers",
+        "cleanup",
+        "backup"
+      ]
+    },
+    "summary": {
+      "tr": "Windows'ta bir program kaldırıldıktan sonra geride kalanları bulan, gerçekten ölü olduklarını kanıtlayan ve geri alınabilir bir yedekle silen araç. Kaldırıcısı olmayan program kayıtlarını, hedefi silinmiş kısayolları, olmayan dosyayı çalıştıran başlangıç girdilerini, boşa tetiklenen zamanlanmış görevleri ve sahipsiz klasörleri tarar. Her bulgu kanıtlarıyla ve bir güven puanıyla gösterilir; toplu düzeltme yalnız yüksek güvenli bulgulara uygulanır. Komut satırı sürümü de vardır. Arayüz Türkçe ve İngilizce.",
+      "en": "A tool that finds what Windows leaves behind after an uninstall, proves it is dead and removes it with a backup you can undo. It scans uninstall entries whose uninstaller is gone, shortcuts pointing at deleted files, startup entries launching missing binaries, scheduled tasks firing at nothing and folders no program claims. Each finding comes with its evidence and a confidence score, and bulk fixing only takes high-confidence findings. A command-line version is included. The interface is in Turkish and English."
+    },
+    "points": {
+      "tr": [
+        "Kaldırılmış programların artıklarını (kayıt, kısayol, görev) tarar",
+        "Her bulgu için kanıt listesi ve güven skoru gösterir",
+        "Okunamayan yerleri eksik değil belirsiz sayar",
+        "Toplu düzeltme yalnız yüksek güven ve çift kanıtlı bulgularda",
+        "Silmeden önce her şeyi yedekler, geri alınabilir",
+        "Kaldırma komutlarını yalnız çözer, çalıştırmaz",
+        "MSIX paketlerini asla kendisi kaldırmaz, komutu gösterir",
+        "Düzeltmeden önce sistem geri yükleme noktası ister",
+        "Komut satırı arayüzü: tara, düzelt, geri yükle, JSON çıktı",
+        "Kullanıcı verilerine (belgeler, kayıtlı oyun) hiç dokunmaz",
+        "Türkçe/İngilizce arasında anında dil değişimi",
+        "Yönetici olmadan kurulum, gerektiğinde yönetici yeniden başlatma"
+      ],
+      "en": [
+        "Scans leftovers from uninstalled programs (registry, shortcuts, tasks)",
+        "Shows an evidence list and confidence score per finding",
+        "Treats unreadable data as inconclusive, not missing",
+        "Bulk fix only for high-confidence, dual-evidence findings",
+        "Backs up everything before deleting, fully reversible",
+        "Resolves uninstall commands but never runs them",
+        "Never removes MSIX packages itself, just shows the command",
+        "Requests a system restore point before bulk fixes",
+        "CLI: scan, fix, restore, JSON output",
+        "Never touches user data like documents or saved games",
+        "Instant Turkish/English language switch",
+        "Installs without admin rights, restarts as admin when needed"
+      ]
+    },
+    "uses": {
+      "tr": [
+        "Kaldırılan programların artıklarını bul",
+        "Her bulgunun kanıtını ve güvenini gör",
+        "Yedekleyip güvenle sil",
+        "İstediğinde tek adımda geri yükle"
+      ],
+      "en": [
+        "Find leftovers of removed programs",
+        "See proof and confidence per finding",
+        "Back up, then delete safely",
+        "Undo it all in one step"
+      ]
+    },
+    "lead": {
+      "tr": "Kaldırma Artığı Bulucu ve Geri Alınabilir Temizleyici",
+      "en": "Uninstall Leftover Finder and Reversible Cleaner"
+    }
+  }
+}
